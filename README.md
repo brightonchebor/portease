@@ -1,16 +1,50 @@
-# React + Vite
+# PortEase 🚢
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+AI-powered digital twin platform for port congestion management.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+PortEase uses artificial intelligence and real-time simulation to predict and prevent port congestion across East Africa. Our platform helps port operators optimize cargo flows, reduce clearance times by 30-40%, and save millions in operational costs.
 
-## React Compiler
+## Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **AI-Powered Forecasting**: Graph neural networks predict congestion zones before bottlenecks occur
+- **Digital Twin Simulation**: Test operational changes virtually with what-if scenarios
+- **Real-time Analytics**: Monitor and optimize port operations in real-time
+- **Sustainability Focus**: Reduce idle times and lower emissions through efficient operations
 
-## Expanding the ESLint configuration
+## Problem We Solve
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Port congestion costs East African economies millions daily. With ports like Mombasa handling 41.1M tonnes (14.1% YoY growth), efficient management is critical. PortEase transforms reactive operations into proactive optimization.
+
+## Technology Stack
+
+- React + Tailwind CSS (Frontend)
+- AI/ML: Graph Neural Networks for predictive analytics
+- Real-time simulation engine
+- Digital twin technology
+
+## Getting Started
+```bash
+# Install dependencies
+npm install
+
+# Run development server
+npm run dev
+
+# Build for production
+npm run build
+```
+
+## Demo
+
+Visit our [interactive demo](#) to see PortEase in action.
+
+
+## License
+
+© 2025 PortEase. All rights reserved.
+
+---
+
+**Built for African ports, powered by AI** 🌍
